@@ -33,6 +33,8 @@ Changelog
   [chris-adam]
 - Switched to PEP 420 native namespace packages.
   [chris-adam]
+- Dropped Python 3.10: Plone 6.2 dev constraints (Zope 6.3) require Python 3.11.
+  [chris-adam]
 
 
 2.0 (2019-04-24)
