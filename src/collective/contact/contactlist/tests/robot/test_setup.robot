@@ -37,8 +37,6 @@ A site without Members folder
 
 Reinstalling creates the Members folder
     [Documentation]  Plone 6 creates it only with the example content
-    # plone6-only: Plone 4 creates the Members folder with the site, not the add-on (not run on Plone 4)
-    [Tags]  plone6-only
     Delete content  /plone/Members
     Uninstall the add-on  ${PRODUCT}
     Install the add-on  ${PRODUCT}

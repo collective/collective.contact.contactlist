@@ -8,9 +8,6 @@ Test Teardown  Close all browsers
 
 *** Test Cases ***
 The action opens a modal with the contact
-    # plone4-bug: Plone 4.3.11+ ignores the contact given in the GET request of the action (form
-    # without allow_prefill_from_GET_request): the form has no contact, saving fails (MIGRATION.md)
-    [Tags]  plone4-bug
     Open the "Add to list" modal  ${ARMY_URL}
     The modal title contains  Add to list
     # the contact is a hidden field of the form
@@ -35,9 +32,6 @@ A new list needs a title
     Wait until element contains  ${MODAL} #formfield-form-widgets-title  Title of the new list is required
 
 Add a contact to a new list
-    # plone4-bug: Plone 4.3.11+ ignores the contact given in the GET request of the action (form
-    # without allow_prefill_from_GET_request): the form has no contact, saving fails (MIGRATION.md)
-    [Tags]  plone4-bug
     Open the "Add to list" modal  ${ARMY_URL}
     Input text  ${MODAL} #form-widgets-title  My new list
     Input text  ${MODAL} #form-widgets-description  Created from a contact
@@ -48,9 +42,6 @@ Add a contact to a new list
     The list contains  ${PLONE_URL}/Members/testuser/my-new-list  My new list  Created from a contact  Armée de terre
 
 Add a contact to an existing list
-    # plone4-bug: Plone 4.3.11+ ignores the contact given in the GET request of the action (form
-    # without allow_prefill_from_GET_request): the form has no contact, saving fails (MIGRATION.md)
-    [Tags]  plone4-bug
     Create an empty list  testuser  existing  Existing list
     Open the "Add to list" modal  ${ARMY_URL}/corpsa
     Select from list by label  ${MODAL} #form-widgets-contact_list  Existing list
@@ -60,9 +51,6 @@ Add a contact to an existing list
     The list contains  ${PLONE_URL}/Members/testuser/existing  Corps A
 
 Add the same contact twice
-    # plone4-bug: Plone 4.3.11+ ignores the contact given in the GET request of the action (form
-    # without allow_prefill_from_GET_request): the form has no contact, saving fails (MIGRATION.md)
-    [Tags]  plone4-bug
     Add the contact to a new list  ${ARMY_URL}  My new list
     Open the "Add to list" modal  ${ARMY_URL}
     Select from list by label  ${MODAL} #form-widgets-contact_list  My new list
