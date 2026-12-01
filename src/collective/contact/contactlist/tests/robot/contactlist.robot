@@ -1,7 +1,6 @@
 *** Settings ***
-Documentation  Package keywords, built on the Plone UI keywords of ui_plone${PLONE_MAJOR}.robot
-...            (PLONE_MAJOR is set by test_robot.py).
-Resource  ui_plone${PLONE_MAJOR}.robot
+Documentation  Package keywords, built on the Plone UI keywords of ui_plone6.robot.
+Resource  ui_plone6.robot
 
 
 *** Variables ***

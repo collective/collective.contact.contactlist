@@ -24,9 +24,6 @@ The user folder is created at the first login
     The personal action links to  contact-contactlist-mylists  ${PLONE_URL}/Members/member
 
 A member can only create a new list
-    # plone4-bug: Plone 4.3.11+ ignores the contact given in the GET request of the action (form
-    # without allow_prefill_from_GET_request): the form has no contact, saving fails (MIGRATION.md)
-    [Tags]  plone4-bug
     Log in as manager testuser
     Create an empty list  testuser  existing  Existing list
     Log in with the login form  member  member123
